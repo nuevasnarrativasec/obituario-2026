@@ -1188,6 +1188,7 @@ button {
     }
     #enero .fila--feature, #febrero .fila--feature, #marzo .fila--feature, #abril .fila--feature, #junio .fila--feature, #julio .fila--feature, #agosto .fila--feature, #setiembre .fila--feature, #octubre .fila--feature, #noviembre .fila--feature, #diciembre .fila--feature{
         padding: 60px 45px 0;
+        max-width: 1225px;
     }
 
 }

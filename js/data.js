@@ -427,7 +427,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'noviembre',
     label: 'Noviembre',
-    pattern: ['feature', 'feature', 'feature'],
+    pattern: ['feature', 'feature', 'feature', 'feature'],
     people: [
       {
         name: 'Sebastián Lelio',
@@ -452,6 +452,14 @@ window.OBITUARIO_DATA = [
         bio: 'Fue la primera mujer en ocupar un viceministerio en el Perú, al asumir el de Comercio. Presidió el directorio de AFP Integra durante más de una década e integró los de Empresa Editora El Comercio y Plural TV.',
         source: '',
         img: 'img/noviembre/maria-jesus-mayu-hume.jpg'
+      },
+      {
+        name: 'Mike Love',
+        years: '(1941–2026)',
+        role: 'Vocalista y fundador de The Beach Boys',
+        bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
+        source: '',
+        img: 'img/noviembre/mike-love.jpg'
       }
     ]
   },

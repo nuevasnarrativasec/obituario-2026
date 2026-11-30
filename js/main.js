@@ -94,7 +94,7 @@
 
     var people = month.people.slice();
     var firstRow = true;
-    var noviembreSides = ['izquierda', 'derecha', 'izquierda'];
+    var noviembreSides = ['izquierda', 'derecha', 'izquierda', 'derecha'];
     var noviembreIndex = 0;
     month.pattern.forEach(function (type) {
       if (type === 'feature') {
