@@ -1154,7 +1154,7 @@ button {
     }
     .hf--ii-4{
         left: 0 !important;
-        width: 27% !important;
+        width: 20% !important;
         top: 81% !important;
     }
     .hf--ii-5{
@@ -1165,7 +1165,7 @@ button {
     .hf--id-2{
         left: 67% !important;
         top: 82% !important;
-        width: 18% !important;
+        width: 26% !important;
     }
 
     .hf--sd-1,
@@ -1227,6 +1227,23 @@ button {
     .persona__bio{
         font-size: 1.1rem;
     }
+
+    #enero section:nth-child(3).fila--feature img,
+    #marzo .fila--gris-fondo img,
+    #marzo section:nth-child(6).fila--blanca img,
+    #abril .fila--gris-fondo img,
+    #julio .fila--gris-fondo img,
+    #setiembre .fila--gris-fondo img,
+    #setiembre section:nth-child(3).fila--foto-izquierda img,
+    #setiembre section.fila--duo-circulo .duo-card:nth-child(1) img,
+    #noviembre section.fila--foto-derecha:nth-child(3) img,
+    #noviembre section.fila--foto-izquierda:nth-child(4) img{
+              border-radius: 20px;
+    }
+    #diciembre .fila--foto-derecha figure{
+      width: 60% !important;
+    }
+
 }
 
 @media only screen and (max-width: 768px) {
