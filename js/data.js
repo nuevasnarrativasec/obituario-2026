@@ -479,8 +479,8 @@ window.OBITUARIO_DATA = [
       {
         name: 'Warren Buffett',
         years: '(1930–2026)',
-        role: 'Inversionista estadounidense',
-        bio: 'Pendiente de edición.',
+        role: 'Inversionista y filántropo estadounidense',
+        bio: 'Conocido como el «Oráculo de Omaha», convirtió Berkshire Hathaway, una empresa textil en declive, en uno de los mayores conglomerados de Estados Unidos. Hizo de la inversión a largo plazo su sello y donó miles de millones de dólares en acciones a obras benéficas. Murió el 1 de diciembre a los 96 años.',
         source: '',
         img: 'img/diciembre/warren-buffet.png'
       }
