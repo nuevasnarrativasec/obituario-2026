@@ -107,20 +107,20 @@ button {
 
 /* columna derecha - superior */
 .hf--sd-1 { left: 56%;   top: 0%;  width: 4.5%; animation: flyInTop 0.9s 0.3s cubic-bezier(.2,.7,.3,1) forwards; }
-.hf--sd-2 { left: 62.5%; top: 0%;  width: 8%;   animation: flyInTop 0.9s 0.15s cubic-bezier(.2,.7,.3,1) forwards; }
+.hf--sd-2 { left: 65%;   top: 0%;  width: 7%;   animation: flyInTop 0.9s 0.15s cubic-bezier(.2,.7,.3,1) forwards; }
 .hf--sd-3 { left: 87%;   top: 3%;  width: 14%;  animation: flyInTop 0.9s 0.35s cubic-bezier(.2,.7,.3,1) forwards; }
 .hf--sd-4 { left: 86%;   top: 21%; width: 15%;  animation: flyInTop 0.9s 0.5s cubic-bezier(.2,.7,.3,1) forwards; }
 
 /* columna izquierda - inferior */
 .hf--ii-1 { left: 0%;    top: 46%; width: 11%; animation: flyInBottom 0.9s 0.3s cubic-bezier(.2,.7,.3,1) forwards; }
-.hf--ii-2 { left: 0%;    top: 68%; width: 11%; animation: flyInBottom 0.9s 0.45s cubic-bezier(.2,.7,.3,1) forwards; }
+.hf--ii-2 { left: 0%;    top: 68%; width: 7%; animation: flyInBottom 0.9s 0.45s cubic-bezier(.2,.7,.3,1) forwards; }
 .hf--ii-3 { left: 13%;   top: 57%; width: 6%; animation: flyInBottom 0.9s 0.6s cubic-bezier(.2,.7,.3,1) forwards; }
 .hf--ii-4 { left: 12.5%; top: 81%; width: 6%;  animation: flyInBottom 0.9s 0.75s cubic-bezier(.2,.7,.3,1) forwards; }
 .hf--ii-5 { left: 19.5%; top: 74%; width: 7%; animation: flyInBottom 0.9s 0.65s cubic-bezier(.2,.7,.3,1) forwards; }
 
 /* columna derecha - inferior */
 .hf--id-1 { left: 86.5%; top: 38%; width: 9%;  animation: flyInBottom 0.9s 0.4s cubic-bezier(.2,.7,.3,1) forwards; }
-.hf--id-2 { left: 67%;   top: 70%; width: 10%; animation: flyInBottom 0.9s 0.7s cubic-bezier(.2,.7,.3,1) forwards; }
+.hf--id-2 { left: 72%;   top: 71%; width: 10%; animation: flyInBottom 0.9s 0.7s cubic-bezier(.2,.7,.3,1) forwards; }
 .hf--id-3 { left: 84%;   top: 58%; width: 16%; animation: flyInBottom 0.9s 0.55s cubic-bezier(.2,.7,.3,1) forwards; }
 
 @keyframes flyInTop {
@@ -416,7 +416,7 @@ button {
 }
 
 .fila--gris-fondo {
-  background: var(--gris-feature);
+  background: #3e3e3e;
   width: 100%;
 }
 
@@ -732,6 +732,13 @@ button {
         margin: 100px 0 0 50px;
         max-width: 250px;
     }
+    
+    #enero section:nth-child(3).fila--feature .persona .persona__nombre{
+      color: #A8903E;
+    }
+    #enero section:nth-child(3).fila--feature img{
+      border: 6px solid #A8903E;
+    }
 
     #enero .fila--blanca,
     #febrero .fila--blanca,
@@ -880,10 +887,10 @@ button {
     }
 
     #febrero .fila--foto-derecha{
-
+      max-width: 1055px;
     }
     #febrero .fila--foto-derecha figure{
-       width: 70% !important;
+       width: 30% !important;
     }
 
 #marzo{
@@ -905,6 +912,30 @@ button {
     #marzo section:nth-child(6) .persona{
         margin: 85px 0 0 20px;
         max-width: 400px;
+    }
+    #marzo section:nth-child(1),
+    #abril section:nth-child(1),
+    #julio section:nth-child(1),
+    #setiembre section:nth-child(1){
+      padding: 60px 45px 20px;
+    }
+    #marzo section:nth-child(1).fila--feature .persona .persona__nombre{
+      color: #A8903E;
+    }
+    #marzo section:nth-child(1).fila--feature img{
+      border: 6px solid #A8903E;
+    }
+    #marzo .fila--duo-cuadrado .duo-card:nth-child(1) .persona__nombre{
+      color:#A8903E;
+    }
+    #marzo .fila--duo-cuadrado .duo-card:nth-child(1) img{
+      border: 6px solid #A8903E;
+    }
+    #marzo section:nth-child(6).fila--blanca img{
+      border: 6px solid #A8903E;
+    }
+    #marzo section:nth-child(6).fila--blanca .persona .persona__nombre{
+      color:#A8903E;
     }
 
 #abril{
@@ -936,6 +967,13 @@ button {
         max-width: 70%;
     }
 
+    #abril section:nth-child(1).fila--feature img {
+        border: 6px solid #A8903E;
+    }
+    #abril section:nth-child(1).fila--feature .persona .persona__nombre {
+        color: #A8903E;
+    }
+
 #junio{
       margin-bottom: 80px;
 }
@@ -955,6 +993,21 @@ button {
         flex-direction: row;
         justify-content: flex-end;
     }
+    #julio section:nth-child(1).fila--feature img {
+        border: 6px solid #A8903E;
+    }
+    #julio section:nth-child(1).fila--feature .persona .persona__nombre {
+        color: #A8903E;
+    }
+
+    #julio .fila--duo-cuadrado .duo-card:nth-child(1) .persona__nombre,
+    #julio .fila--duo-cuadrado .duo-card:nth-child(2) .persona__nombre{
+      color:#A8903E;
+    }
+    #julio .fila--duo-cuadrado .duo-card:nth-child(1) img,
+    #julio .fila--duo-cuadrado .duo-card:nth-child(2) img{
+      border: 6px solid #A8903E;
+    }
 
 #agosto{
       margin-bottom: 80px;
@@ -970,11 +1023,47 @@ button {
         justify-content: end;
     }
 
+    #setiembre section:nth-child(1).fila--feature img {
+        border: 6px solid #A8903E;
+    }
+    #setiembre section:nth-child(1).fila--feature .persona .persona__nombre {
+        color: #A8903E;
+    }
+    #setiembre section:nth-child(3).fila--foto-izquierda img{
+      border: 6px solid #A8903E;
+    }
+    #setiembre section:nth-child(3).fila--foto-izquierda .persona .persona__nombre{
+      color: #A8903E;
+    }
+    #setiembre section.fila--duo-circulo .duo-card:nth-child(1) img{
+      border: 6px solid #A8903E;
+    }
+    #setiembre section.fila--duo-circulo .duo-card:nth-child(1) .persona .persona__nombre{
+      color: #A8903E;
+    }
+    #setiembre section.fila--duo-cuadrado .duo-card:nth-child(2) img{
+      border: 6px solid #A8903E;
+    }
+    #setiembre section.fila--duo-cuadrado .duo-card:nth-child(2) .persona__nombre{
+      color: #A8903E;
+    }
+
 #octubre{
-      margin-bottom: 80px;
+     margin-bottom: 80px;
 }
     #octubre .fila--foto-izquierda{
+      max-width: 1000px !important;
             flex-direction: row-reverse;
+    }
+    #octubre .fila--foto-izquierda .foto--feature{
+      border: 6px solid #A8903E;
+          width: 35%;
+    }
+    #octubre .fila--foto-izquierda .foto--feature img{
+      border-radius: 0;
+    }
+    #octubre .fila--foto-izquierda .persona__nombre{
+      color: #A8903E;
     }
 
 #noviembre{
@@ -988,10 +1077,29 @@ button {
         max-width: 500px;
         width: 100%;
     }
+    #noviembre section.fila--foto-derecha:nth-child(3) img{
+      border: 6px solid #A8903E;
+    }
+    #noviembre section.fila--foto-derecha:nth-child(3) .persona__nombre{
+      color: #A8903E;
+    }
+    #noviembre section.fila--foto-izquierda:nth-child(4) img{
+      border: 6px solid #A8903E;
+    }
+    #noviembre section.fila--foto-izquierda:nth-child(4) .persona__nombre{
+      color: #A8903E;
+    }
+    #noviembre section.fila--foto-derecha:nth-child(5) figure{
+          width: 30%;
+    }
+
 
 #diciembre{
       margin-bottom: 80px;
 }
+  #diciembre .fila--foto-derecha figure{
+    width: 30% !important;
+  }
 
 .main-footer{
     background-color: #000;
@@ -1184,11 +1292,30 @@ button {
 @media only screen and (min-width: 1024px) {
 
     .hf--id-2{
-        top: 82%;
+        top: 71%;
     }
     #enero .fila--feature, #febrero .fila--feature, #marzo .fila--feature, #abril .fila--feature, #junio .fila--feature, #julio .fila--feature, #agosto .fila--feature, #setiembre .fila--feature, #octubre .fila--feature, #noviembre .fila--feature, #diciembre .fila--feature{
-        padding: 60px 45px 0;
+            padding: 60px 45px 20px;
         max-width: 1225px;
     }
 
 }
+
+.linea-peruanos{
+  margin-top: 30px;
+  text-align: center;
+}
+  .linea-peruanos p{
+    color: #A8903E;
+    font: 1rem/1.3 "Roboto", sans-serif;
+    font-weight: 600;
+  }
+  .linea-peruanos p span{
+    border-radius: 10px;
+    height: 4px;
+    background-color: #A8903E;
+    display: inline-block;
+    vertical-align: middle;
+    width: 40px;
+    margin: 0 5px;
+  }

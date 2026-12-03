@@ -107,7 +107,7 @@ window.OBITUARIO_DATA = [
         role: 'Cantautor estadounidense',
         bio: 'Saltó a la fama con «Oh! Carol» y «Breaking Up Is Hard to Do». En los años setenta volvió a encabezar las listas de popularidad con «Laughter in the Rain».',
         source: '',
-        img: 'img/febrero/neil-sedaka.jpg'
+        img: 'img/febrero/neil-sedaka.png'
       }
     ]
   },
@@ -341,7 +341,7 @@ window.OBITUARIO_DATA = [
         role: 'Cantante criolla peruana',
         bio: 'Conocida como la «Flor Morena de la Canción Criolla», difundió el repertorio peruano desde la radio y en escenarios de América Latina y Estados Unidos.',
         source: '',
-        img: 'img/setiembre/edith-barr.png'
+        img: 'img/setiembre/edith-barr.jpg'
       },
       {
         name: 'Rosa Fung Pineda',
@@ -459,22 +459,30 @@ window.OBITUARIO_DATA = [
         role: 'Vocalista y fundador de The Beach Boys',
         bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
         source: '',
-        img: 'img/noviembre/mike-love.jpg'
+        img: 'img/noviembre/mike-love.png'
       }
     ]
   },
   {
     id: 'diciembre',
     label: 'Diciembre',
-    pattern: ['feature'],
+    pattern: ['feature', 'feature'],
     people: [
       {
-        name: 'Nombre Apellido',
-        years: '(1939- 2026)',
-        role: 'Escritor peruano',
-        bio: 'Célebre por novelas como Un mundo para Julius, su primera y más emblemática obra, La vida exagerada de Martín Romaña o No me esperen en abril.',
+        name: 'Michael Caine',
+        years: '(1933–2026)',
+        role: 'Actor británico',
+        bio: 'Ganó dos premios Óscar como actor de reparto por Hannah y sus hermanas y Las reglas de la casa de la sidra. Interpretó al espía Harry Palmer en Ipcress y, décadas después, a Alfred Pennyworth, el mayordomo y confidente de Batman, en la trilogía de Christopher Nolan.',
         source: '',
-        img: 'img/diciembre/diciembre.png'
+        img: 'img/diciembre/michael-caine.png'
+      },
+      {
+        name: 'Warren Buffett',
+        years: '(1930–2026)',
+        role: 'Inversionista estadounidense',
+        bio: 'Pendiente de edición.',
+        source: '',
+        img: 'img/diciembre/warren-buffet.png'
       }
     ]
   }

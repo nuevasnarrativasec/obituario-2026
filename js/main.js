@@ -96,11 +96,14 @@
     var firstRow = true;
     var noviembreSides = ['izquierda', 'derecha', 'izquierda', 'derecha'];
     var noviembreIndex = 0;
+    var diciembreSides = ['izquierda', 'derecha'];
+    var diciembreIndex = 0;
     month.pattern.forEach(function (type) {
       if (type === 'feature') {
         var p = people.shift();
         if (!p) return;
-        var forceSide = month.id === 'noviembre' ? noviembreSides[noviembreIndex++] : null;
+        var forceSide = month.id === 'noviembre' ? noviembreSides[noviembreIndex++] :
+          month.id === 'diciembre' ? diciembreSides[diciembreIndex++] : null;
         section.appendChild(buildFeatureRow(p, firstRow, forceSide));
       } else if (type === 'duo') {
         var pair = [people.shift(), people.shift()].filter(Boolean);
