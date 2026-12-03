@@ -1134,16 +1134,24 @@ button {
 
     }
     .hf--si-1{
-        width: 25% !important;
+      left: 0;
+        width: 30% !important;
     }
     .hf--si-2{
+      display: none;
         left: 60% !important;
         width: 20% !important;
         top: 2% !important;
     }
+    .hf--si-3{
+        left: 45% !important;
+        width: 30% !important;
+        top: 0 !important;
+        opacity: 1;
+    }
     .hf--ii-3{
-        left: 80% !important;
-        top: 13% !important;
+        left: 0 !important;
+        top: 70% !important;
         width: 20% !important;
         display: block !important;
     }
@@ -1156,16 +1164,28 @@ button {
         left: 0 !important;
         width: 20% !important;
         top: 81% !important;
+        display: none;
     }
     .hf--ii-5{
-        left: 5% !important;
-        top: 68% !important;
+        left: 10% !important;
+        top: 83% !important;
         width: 19% !important;
     }
     .hf--id-2{
-        left: 67% !important;
+        left: 53% !important;
         top: 82% !important;
-        width: 26% !important;
+        width: 37% !important;
+    }
+
+    .hf--sd-3{
+      display: block !important;
+      left: 85%;
+      width: 30% !important;
+    }
+    .hf--sd-4 {
+        display: block !important;
+        top: 320%;
+        width: 50%;
     }
 
     .hf--sd-1,
