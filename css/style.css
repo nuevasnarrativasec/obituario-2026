@@ -557,11 +557,8 @@ button {
 }
 
 .persona__fuente {
-  margin: 0;
-  font-family: 'IvyOra Display Medium';
-  font-size: .9rem;
-  color: #000;
-  font-weight: bold;
+  display: block;
+  font-style: italic;
 }
 
 /* ===================== RESPONSIVE ===================== */

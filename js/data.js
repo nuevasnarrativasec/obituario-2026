@@ -270,7 +270,7 @@ window.OBITUARIO_DATA = [
         years: '(1930–2026)',
         role: 'Compositor y percusionista peruano',
         bio: 'Conocido como el «Rey del Festejo», compuso «Negrito Chinchiví», «En el galpón» y «La comadre Cocoliche», piezas que pasaron al repertorio de la música afroperuana.',
-        source: 'Archivo histórico de El Comercio',
+        source: 'Archivo histórico El Comercio',
         img: 'img/julio/pepe-villalobos-cavero.jpg'
       },
       {
@@ -348,7 +348,7 @@ window.OBITUARIO_DATA = [
         years: '(Fallecida en 2026)',
         role: 'Arqueóloga peruana',
         bio: 'Estudió el complejo arqueológico Las Haldas, en Áncash, e investigó los textiles prehispánicos. Enseñó en la Universidad Nacional Mayor de San Marcos, donde dirigió el Museo de Arqueología y Etnología.',
-        source: 'Archivo histórico de El Peruano',
+        source: 'Archivo histórico El Peruano',
         img: 'img/setiembre/rosa-fung-pineda.jpg'
       },
       {

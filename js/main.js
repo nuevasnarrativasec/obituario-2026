@@ -25,10 +25,11 @@
     wrap.appendChild(el('h3', 'persona__nombre', person.name));
     wrap.appendChild(el('p', 'persona__anios', person.years));
     wrap.appendChild(el('p', 'persona__rol', person.role));
-    wrap.appendChild(el('p', 'persona__bio', person.bio));
+    var bioHtml = person.bio;
     if (person.source) {
-      wrap.appendChild(el('p', 'persona__fuente', 'Foto: ' + person.source));
+      bioHtml += ' <span class="persona__fuente">Foto: ' + person.source + '</span>';
     }
+    wrap.appendChild(el('p', 'persona__bio', bioHtml));
     return wrap;
   }
 
