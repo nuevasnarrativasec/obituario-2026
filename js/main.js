@@ -27,7 +27,7 @@
     wrap.appendChild(el('p', 'persona__rol', person.role));
     wrap.appendChild(el('p', 'persona__bio', person.bio));
     if (person.source) {
-      wrap.appendChild(el('p', 'persona__fuente', 'Fuente: ' + person.source));
+      wrap.appendChild(el('p', 'persona__fuente', 'Foto: ' + person.source));
     }
     return wrap;
   }

@@ -270,7 +270,7 @@ window.OBITUARIO_DATA = [
         years: '(1930–2026)',
         role: 'Compositor y percusionista peruano',
         bio: 'Conocido como el «Rey del Festejo», compuso «Negrito Chinchiví», «En el galpón» y «La comadre Cocoliche», piezas que pasaron al repertorio de la música afroperuana.',
-        source: '',
+        source: 'Archivo histórico de El Comercio',
         img: 'img/julio/pepe-villalobos-cavero.jpg'
       },
       {
@@ -348,7 +348,7 @@ window.OBITUARIO_DATA = [
         years: '(Fallecida en 2026)',
         role: 'Arqueóloga peruana',
         bio: 'Estudió el complejo arqueológico Las Haldas, en Áncash, e investigó los textiles prehispánicos. Enseñó en la Universidad Nacional Mayor de San Marcos, donde dirigió el Museo de Arqueología y Etnología.',
-        source: '',
+        source: 'Archivo histórico de El Peruano',
         img: 'img/setiembre/rosa-fung-pineda.jpg'
       },
       {
@@ -419,7 +419,7 @@ window.OBITUARIO_DATA = [
         years: '(1959–2026)',
         role: 'Cantante y compositor peruano',
         bio: 'El músico tarmeño Pascual Coronado Capcha, conocido como el «Rey de la Carretera Central», fue una figura de la cumbia andina. Entre sus temas más recordados figuran «Si me ibas a dejar», «Los hombres también lloran» y «Amor de pobre».',
-        source: '',
+        source: 'Diario Trome',
         img: 'img/octubre/pascualillo-coronado.jpg'
       }
     ]
@@ -450,7 +450,7 @@ window.OBITUARIO_DATA = [
         years: '(1948–2026)',
         role: 'Economista y directora de empresas peruana',
         bio: 'Fue la primera mujer en ocupar un viceministerio en el Perú, al asumir el de Comercio. Presidió el directorio de AFP Integra durante más de una década e integró los de Empresa Editora El Comercio y Plural TV.',
-        source: '',
+        source: 'El Comercio',
         img: 'img/noviembre/maria-jesus-mayu-hume.jpg'
       },
       {
