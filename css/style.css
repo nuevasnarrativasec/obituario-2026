@@ -103,7 +103,7 @@ button {
 
 /* columna izquierda - superior */
 .hf--si-1 { left: 2%;    top: 0;  width: 13%; animation: flyInTop 0.9s 0.1s cubic-bezier(.2,.7,.3,1) forwards; }
-.hf--si-2 { left: 16%;   top: 3%;  width: 8%;  animation: flyInTop 0.9s 0.25s cubic-bezier(.2,.7,.3,1) forwards; }
+.hf--si-2 { left: 16%;   top: 3%;  width: 11%;  animation: flyInTop 0.9s 0.25s cubic-bezier(.2,.7,.3,1) forwards; }
 
 /* columna derecha - superior */
 .hf--sd-1 { left: 56%;   top: 0%;  width: 4.5%; animation: flyInTop 0.9s 0.3s cubic-bezier(.2,.7,.3,1) forwards; }
