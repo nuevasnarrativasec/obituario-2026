@@ -11,7 +11,7 @@ window.OBITUARIO_DATA = [
         years: '(1955–2026)',
         role: 'Cineasta húngaro',
         bio: 'Director de Sátántangó y El caballo de Turín, llevó los planos secuencia en blanco y negro al centro de su cine. Su manera de filmar el paso del tiempo y la vida cotidiana marcó a varias generaciones de realizadores.',
-        source: '',
+        source: 'AP',
         img: 'img/enero/bela-tar.png'
       },
       {
@@ -19,7 +19,7 @@ window.OBITUARIO_DATA = [
         years: '(1947–2026)',
         role: 'Historiador y sociólogo peruano',
         bio: 'Profesor principal de la PUCP, investigó el racismo y la violencia política en el Perú. En El tiempo del miedo estudió los orígenes y el desarrollo del conflicto armado interno.',
-        source: '',
+        source: 'Archivo histórico El Comercio',
         img: 'img/enero/nelson-manrique.jpg'
       },
       {
@@ -27,7 +27,7 @@ window.OBITUARIO_DATA = [
         years: '(1932–2026)',
         role: 'Diseñador italiano',
         bio: 'Fundó la casa Valentino e hizo de su rojo intenso un sello de la alta costura. Vistió a figuras como Elizabeth Taylor y Jacqueline Kennedy, quien eligió un diseño suyo para casarse con Aristóteles Onassis.',
-        source: '',
+        source: 'AFP',
         img: 'img/enero/valentino-garavani.jpg'
       },
       {
@@ -35,7 +35,7 @@ window.OBITUARIO_DATA = [
         years: '(1941–2026)',
         role: 'Cantautor estadounidense',
         bio: 'Debutó en 1969 con Ten Songs by Tucker Zimmerman, un disco que admiró David Bowie. Más de cinco décadas después, grabó Dance of Love con Big Thief y llegó a una nueva generación de oyentes.',
-        source: '',
+        source: 'Disco Dance',
         img: 'img/enero/tucker-zimmerman.jpg'
       },   
       {
@@ -43,7 +43,7 @@ window.OBITUARIO_DATA = [
         years: '(1954–2026)',
         role: 'Actriz y comediante canadiense',
         bio: 'Interpretó a la madre de Kevin en Mi pobre angelito y a Delia Deetz en Beetlejuice. Ganó un Emmy por su papel de Moira Rose, la excéntrica matriarca de Schitt’s Creek.',
-        source: '',
+        source: 'AP',
         img: 'img/enero/catherine-ohara.jpg'
       },  
       {
@@ -51,7 +51,7 @@ window.OBITUARIO_DATA = [
         years: '(1943–2026)',
         role: 'Artista suizo vinculado al Perú',
         bio: 'Experimentó con la luz y las nuevas tecnologías e hizo partícipe al público de sus obras. En Lima organizó los festivales Contacta e integró el colectivo de arte experimental E.P.S. Huayco.',
-        source: '',
+        source: 'Nancy Chappell',
         img: 'img/enero/francesco-mariotti.jpg'
       }      
     ]
@@ -66,7 +66,7 @@ window.OBITUARIO_DATA = [
         years: '(1977–2026)',
         role: 'Actor estadounidense',
         bio: 'Se hizo conocido como Dawson Leery, el adolescente aficionado al cine que dio nombre a Dawson’s Creek. También protagonizó Varsity Blues, sobre un equipo de fútbol americano escolar en Texas.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/febrero/james-van-der-beek.png'
       },
       {
@@ -74,7 +74,7 @@ window.OBITUARIO_DATA = [
         years: '(1933–2026)',
         role: 'Escritor neerlandés',
         bio: 'Autor de la novela Rituales, fue también un referente de la literatura de viajes. En El desvío a Santiago recorrió España y escribió sobre su historia, su arte y sus ciudades.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/febrero/cees-nooteboom.jpg'
       },
       {
@@ -82,7 +82,7 @@ window.OBITUARIO_DATA = [
         years: '(1931–2026)',
         role: 'Actor estadounidense',
         bio: 'Interpretó al abogado de los Corleone en El padrino y al teniente coronel Kilgore en Apocalypse Now. Ganó el Óscar a mejor actor por Tender Mercies, en la que encarnó a un cantante de country venido a menos.',
-        source: '',
+        source: 'AP',
         img: 'img/febrero/robert-duvall.jpg'
       },
       {
@@ -90,7 +90,7 @@ window.OBITUARIO_DATA = [
         years: '(1930–2026)',
         role: 'Documentalista estadounidense',
         bio: 'En películas como Titicut Follies, High School y National Gallery observó desde dentro el funcionamiento de cárceles, escuelas y museos. La Academia de Hollywood le otorgó un Óscar honorífico en 2016.',
-        source: '',
+        source: 'AFP',
         img: 'img/febrero/frederick-wiseman.jpg'
       },
       {
@@ -98,7 +98,7 @@ window.OBITUARIO_DATA = [
         years: '(1950–2026)',
         role: 'Músico neoyorquino de origen puertorriqueño',
         bio: 'Con su trombón y sus arreglos ayudó a definir el sonido de la salsa de Nueva York. Grabó con Héctor Lavoe y Rubén Blades y, como cantante, popularizó «Idilio» y «El gran varón».',
-        source: '',
+        source: 'AP',
         img: 'img/febrero/willie-colon.jpg'
       },
       {
@@ -106,7 +106,7 @@ window.OBITUARIO_DATA = [
         years: '(1939–2026)',
         role: 'Cantautor estadounidense',
         bio: 'Saltó a la fama con «Oh! Carol» y «Breaking Up Is Hard to Do». En los años setenta volvió a encabezar las listas de popularidad con «Laughter in the Rain».',
-        source: '',
+        source: 'AFP',
         img: 'img/febrero/neil-sedaka.png'
       }
     ]
@@ -121,7 +121,7 @@ window.OBITUARIO_DATA = [
         years: '(1939–2026)',
         role: 'Escritor peruano',
         bio: 'En Un mundo para Julius retrató las jerarquías y los prejuicios de la élite limeña desde la mirada de un niño. Escribió también La vida exagerada de Martín Romaña y recibió el Premio FIL de Literatura en Lenguas Romances en 2012.',
-        source: '',
+        source: 'Karen Zárate',
         img: 'img/marzo/alfredo-bryce-echenique.png'
       },
       {
@@ -129,7 +129,7 @@ window.OBITUARIO_DATA = [
         years: '(1929–2026)',
         role: 'Filósofo y sociólogo alemán',
         bio: 'Figura de la Escuela de Fráncfort, estudió cómo se forma la opinión pública y qué papel cumple el diálogo en la democracia. Su Teoría de la acción comunicativa fue una de las obras centrales de su trayectoria.',
-        source: '',
+        source: 'EFE',
         img: 'img/marzo/jurgen-habermas.jpg'
       },
       {
@@ -137,7 +137,7 @@ window.OBITUARIO_DATA = [
         years: '(1947–2026)',
         role: 'Relator deportivo argentino',
         bio: 'Fue una de las voces más reconocibles del fútbol televisado en Argentina. Relató durante años en Fútbol de Primera y luego en Fútbol para Todos.',
-        source: '',
+        source: 'La Nación GDA',
         img: 'img/marzo/marcelo-araujo.jpg'
       },
       {
@@ -145,7 +145,7 @@ window.OBITUARIO_DATA = [
         years: '(1940–2026)',
         role: 'Actor y artista marcial estadounidense',
         bio: 'Su combate con Bruce Lee en El furor del dragón lo dio a conocer entre los aficionados al cine de artes marciales. Se convirtió en estrella del cine de acción y protagonizó la serie Walker, Texas Ranger.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/marzo/chuck-norris.jpg'
       },
       {
@@ -153,7 +153,7 @@ window.OBITUARIO_DATA = [
         years: '(1962–2026)',
         role: 'Comediante e imitador peruano',
         bio: 'Se hizo conocido por sus imitaciones en la televisión, en programas como Risas y salsa y Recargados de risa. En la radio fue una de las voces de Los Chistosos, de RPP.',
-        source: '',
+        source: 'Alessandro Currarino',
         img: 'img/marzo/manolo-rojas.jpg'
       },
       {
@@ -161,7 +161,7 @@ window.OBITUARIO_DATA = [
         years: '(1932–2026)',
         role: 'Cineasta y escritor alemán',
         bio: 'Cofirmó el Manifiesto de Oberhausen, que dio impulso al Nuevo Cine Alemán. Dirigió Una muchacha sin historia (Abschied von gestern) y amplió su trabajo de experimentación a la literatura y la televisión.',
-        source: '',
+        source: 'AFP',
         img: 'img/marzo/alexander-kluge.jpg'
       },      
       {
@@ -169,7 +169,7 @@ window.OBITUARIO_DATA = [
         years: '(1946–2026)',
         role: 'Guitarrista y compositor peruano',
         bio: 'Acompañó a Chabuca Granda y desarrolló buena parte de su carrera en Argentina, donde formó el trío Vitale–Baraj–González. También tocó con Mercedes Sosa y Fito Páez.',
-        source: '',
+        source: 'Nancy Chappell',
         img: 'img/marzo/lucho-gonzalez.jpg'
       }
     ]
@@ -184,7 +184,7 @@ window.OBITUARIO_DATA = [
         years: '(1946–2026)',
         role: 'Periodista y escritor hispanoperuano',
         bio: 'Nació en Bilbao y desarrolló su carrera en el Perú, donde fue una de las voces de RPP durante más de dos décadas. También condujo programas en PBO Radio, enseñó en la universidad y escribió Inútil es decir que te he olvidado.',
-        source: '',
+        source: 'Archivo histórico El Comercio',
         img: 'img/abril/jose-maria-chema-salcedo.png'
       }
     ]
@@ -199,7 +199,7 @@ window.OBITUARIO_DATA = [
         years: '(1949–2026)',
         role: 'Cantante y compositor argentino',
         bio: 'Cofundó y dio voz a Patricio Rey y sus Redonditos de Ricota, una de las bandas más influyentes del rock argentino. Tras la separación del grupo, continuó su carrera con Los Fundamentalistas del Aire Acondicionado.',
-        source: '',
+        source: 'AFP',
         img: 'img/junio/indio-solari.png'
       },
       {
@@ -207,7 +207,7 @@ window.OBITUARIO_DATA = [
         years: '(1969–2026)',
         role: 'Historietista y cineasta franco-iraní',
         bio: 'En la novela gráfica Persépolis contó su infancia durante la Revolución iraní y su experiencia en el exilio. Codirigió la adaptación animada, que ganó el Premio del Jurado en Cannes, y recibió el Premio Princesa de Asturias de Comunicación y Humanidades en 2024.',
-        source: '',
+        source: 'AP',
         img: 'img/junio/marjane-satrapi.jpg'
       },      
       {
@@ -215,7 +215,7 @@ window.OBITUARIO_DATA = [
         years: '(1993–2026)',
         role: 'Cantante y productor estadounidense',
         bio: 'Ganó popularidad con «Alien Boy» y «Life Goes On», y convirtió sus videoclips humorísticos en parte de su identidad artística. Murió en una colisión de helicópteros en Río de Janeiro.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/junio/oliver-tree.jpg'
       },
       {
@@ -223,7 +223,7 @@ window.OBITUARIO_DATA = [
         years: '(2002–2026)',
         role: 'Creador de contenido argentino',
         bio: 'Gaspar Prim Díaz se hizo popular en YouTube con entrevistas callejeras en las que sorprendía a desconocidos con preguntas incómodas y humor absurdo. Murió en la misma colisión de helicópteros que Oliver Tree, en Río de Janeiro.',
-        source: '',
+        source: 'Facebook Gaspi',
         img: 'img/junio/gaspi.jpg'
       },
       {
@@ -231,7 +231,7 @@ window.OBITUARIO_DATA = [
         years: '(1939–2026)',
         role: 'Historiador italiano',
         bio: 'Pionero de la microhistoria, reconstruyó en El queso y los gusanos la visión del mundo de un molinero del siglo XVI a partir de los registros de su proceso ante la Inquisición.',
-        source: '',
+        source: 'Nancy Chappell',
         img: 'img/junio/carlo-ginzburg.jpg'
       }
     ]
@@ -246,7 +246,7 @@ window.OBITUARIO_DATA = [
         years: '(1949–2026)',
         role: 'Escritor peruano',
         bio: 'En Montacerdos narró, desde la voz de una niña, la llegada de una familia a una barriada del Rímac. Su manera de contar la experiencia de la migración le valió el Premio Casa de la Literatura Peruana en 2019.',
-        source: '',
+        source: 'Hugo Perez',
         img: 'img/julio/cronwell-jara.png'
       },
       {
@@ -254,7 +254,7 @@ window.OBITUARIO_DATA = [
         years: '(1975–2026)',
         role: 'DJ y productor francés',
         bio: 'Vincent Belorgey alcanzó notoriedad internacional con «Nightcall», el tema que abre Drive. En OutRun reunió sintetizadores y referencias al cine y los videojuegos de los años ochenta.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/julio/kavinsky.jpg'
       },
       {
@@ -262,7 +262,7 @@ window.OBITUARIO_DATA = [
         years: '(1970–2026)',
         role: 'Cantautor y actor irlandés',
         bio: 'Lideró la banda The Frames y protagonizó Once junto a Markéta Irglová. Ambos ganaron el Óscar a mejor canción original por «Falling Slowly», compuesta para la película.',
-        source: '',
+        source: 'AP',
         img: 'img/julio/glen-hansard.jpg'
       },
       {
@@ -278,7 +278,7 @@ window.OBITUARIO_DATA = [
         years: '(1920–2026)',
         role: 'Poeta peruano',
         bio: 'Obrero y autodidacta, llevó a la poesía la experiencia de los trabajadores y los barrios populares. Formó el Grupo Intelectual Primero de Mayo y publicó libros como Invasión poderosa y Rebuzno propio.',
-        source: '',
+        source: 'Cesar Campos',
         img: 'img/julio/leoncio-bueno.jpg'
       }      
     ]
@@ -293,7 +293,7 @@ window.OBITUARIO_DATA = [
         years: '(1989–2026)',
         role: 'Actriz estadounidense',
         bio: 'Se hizo conocida como Claire Bennet, la animadora de Héroes, e interpretó a la cantante Juliette Barnes en Nashville. En el cine encarnó a Kirby Reed en la saga Scream.',
-        source: '',
+        source: 'AP',
         img: 'img/agosto/hayden-panettiere.png'
       },
       {
@@ -301,7 +301,7 @@ window.OBITUARIO_DATA = [
         years: '(1943–2026)',
         role: 'Cantante y percusionista uruguayo',
         bio: 'Conocido como el «Negro Rada», llevó el candombe al encuentro con el rock y el jazz. Integró El Kinto y Tótem, dos grupos decisivos en la renovación de la música popular uruguaya.',
-        source: '',
+        source: 'AFP',
         img: 'img/agosto/ruben-rada.jpg'
       },
       {
@@ -309,7 +309,7 @@ window.OBITUARIO_DATA = [
         years: '(1946–2026)',
         role: 'Cantautora estadounidense',
         bio: 'Escribió e interpretó clásicos del country como «Jolene» y «I Will Always Love You», que más tarde popularizó también Whitney Houston. Con Imagination Library impulsó la lectura infantil mediante el envío gratuito de libros.',
-        source: '',
+        source: 'AP',
         img: 'img/agosto/dolly-parton.jpg'
       },
       {
@@ -317,7 +317,7 @@ window.OBITUARIO_DATA = [
         years: '(1946–2026)',
         role: 'Actor británico',
         bio: 'Encarnó al doctor Frank-N-Furter en The Rocky Horror Picture Show y al payaso Pennywise en la miniserie It. También interpretó al mayordomo Wadsworth en Clue.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/agosto/tim-curry.jpg'
       },
       {
@@ -325,7 +325,7 @@ window.OBITUARIO_DATA = [
         years: '(1929–2026)',
         role: 'Artista japonesa',
         bio: 'Hizo de los lunares y las calabazas sus motivos más reconocibles. En sus salas de espejos infinitos, las luces y los reflejos convierten un espacio cerrado en un entorno que parece no terminar.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/agosto/yayoi-kusama.jpg'
       }        
     ]
@@ -340,7 +340,7 @@ window.OBITUARIO_DATA = [
         years: '(1936–2026)',
         role: 'Cantante criolla peruana',
         bio: 'Conocida como la «Flor Morena de la Canción Criolla», difundió el repertorio peruano desde la radio y en escenarios de América Latina y Estados Unidos.',
-        source: '',
+        source: 'Richard Hirano',
         img: 'img/setiembre/edith-barr.jpg'
       },
       {
@@ -356,7 +356,7 @@ window.OBITUARIO_DATA = [
         years: '(1951–2026)',
         role: 'Actor cómico peruano',
         bio: 'Fue un rostro habitual del humor televisivo y trabajó durante décadas con Jorge Benavides, desde JB Noticias hasta El wasap de JB.',
-        source: '',
+        source: 'Allen Quintana',
         img: 'img/setiembre/enrique-espejo-yuca.jpg'
       },
       {
@@ -364,7 +364,7 @@ window.OBITUARIO_DATA = [
         years: '(1957–2026)',
         role: 'Cantante francesa',
         bio: 'Formó con Fred Chichin el dúo Les Rita Mitsouko. Su voz y su presencia teatral marcaron «Marcia Baïla» y «C’est comme ça», dos éxitos del pop francés de los años ochenta.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/setiembre/catherine-ringer.jpg'
       },
       {
@@ -372,7 +372,7 @@ window.OBITUARIO_DATA = [
         years: '(1941–2026)',
         role: 'Documentalista chileno',
         bio: 'Dirigió La batalla de Chile, trilogía que documentó los últimos meses del gobierno de Salvador Allende y el golpe de 1973. Volvió sobre la memoria de la dictadura en Nostalgia de la luz y recibió en 2023 el Premio Nacional de Artes de la Representación y Audiovisuales.',
-        source: '',
+        source: 'EFE',
         img: 'img/setiembre/patricio-guzman.jpg'
       },
       {
@@ -380,7 +380,7 @@ window.OBITUARIO_DATA = [
         years: '(1944–2026)',
         role: 'Artista popular peruano',
         bio: 'Fue uno de los principales difusores de las tablas de Sarhua, tradición ayacuchana que representa en madera escenas de la vida familiar y comunal. Contribuyó a que esta pintura se conociera en Lima y en el extranjero.',
-        source: '',
+        source: 'Juan Ponce',
         img: 'img/setiembre/primitivo-evanan.jpg'
       }
     ]
@@ -395,7 +395,7 @@ window.OBITUARIO_DATA = [
         years: '(1940–2026)',
         role: 'Actor británico',
         bio: 'Interpretó al capitán Jean-Luc Picard en Star Trek y al profesor Charles Xavier en X-Men. Antes de hacerse conocido por esos papeles, desarrolló una extensa carrera teatral en la Royal Shakespeare Company.',
-        source: '',
+        source: 'AP',
         img: 'img/octubre/patrick-stewart.png'
       },   
       {
@@ -403,7 +403,7 @@ window.OBITUARIO_DATA = [
         years: '(1945–2026)',
         role: 'Cantautor italoargentino',
         bio: 'Nacido en Italia y criado en Argentina, se hizo conocido en América Latina con «Mi viejo». Su repertorio también incluyó canciones de contenido social como «Para el pueblo lo que es del pueblo».',
-        source: '',
+        source: 'Alessandro Currarino',
         img: 'img/octubre/piero.jpg'
       },    
       {
@@ -411,7 +411,7 @@ window.OBITUARIO_DATA = [
         years: '(1988–2026)',
         role: 'Artista visual peruana',
         bio: 'Combinó el bordado, el tejido y la escultura blanda para explorar la fragilidad del cuerpo. En 2026 presentó Suave por dentro en el Ministerio de Cultura y Soñar con fuego en el ICPNA.',
-        source: '',
+        source: 'Sheyla Enriquez',
         img: 'img/octubre/maria-abaddon.jpg'
       },         
       {
@@ -434,7 +434,7 @@ window.OBITUARIO_DATA = [
         years: '(1974–2026)',
         role: 'Cineasta chileno',
         bio: 'Nacido en Mendoza y formado en Chile, dirigió Gloria y Una mujer fantástica. Esta última, protagonizada por Daniela Vega, le dio a Chile en 2018 su primer Óscar a mejor película de habla no inglesa.',
-        source: '',
+        source: 'AP',
         img: 'img/noviembre/sebastian-lelio.png'
       },
       {
@@ -442,7 +442,7 @@ window.OBITUARIO_DATA = [
         years: '(1959–2026)',
         role: 'Comediante peruano',
         bio: 'José Lorenzo Zubiate Zegarra se dio a conocer como cómico ambulante en las plazas de Lima. Llevó ese humor de calle a la televisión y lo presentó ante comunidades de peruanos en Europa.',
-        source: '',
+        source: 'Britanie Arroyo',
         img: 'img/noviembre/mondonguito.jpg'
       },
       {
@@ -458,7 +458,7 @@ window.OBITUARIO_DATA = [
         years: '(1941–2026)',
         role: 'Vocalista y fundador de The Beach Boys',
         bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/noviembre/mike-love.png'
       }
     ]
@@ -473,7 +473,7 @@ window.OBITUARIO_DATA = [
         years: '(1933–2026)',
         role: 'Actor británico',
         bio: 'Ganó dos premios Óscar como actor de reparto por Hannah y sus hermanas y Las reglas de la casa de la sidra. Interpretó al espía Harry Palmer en Ipcress y, décadas después, a Alfred Pennyworth, el mayordomo y confidente de Batman, en la trilogía de Christopher Nolan.',
-        source: '',
+        source: 'AP',
         img: 'img/diciembre/michael-caine.png'
       },
       {
@@ -481,7 +481,7 @@ window.OBITUARIO_DATA = [
         years: '(1930–2026)',
         role: 'Inversionista y filántropo estadounidense',
         bio: 'Conocido como el «Oráculo de Omaha», convirtió Berkshire Hathaway, una empresa textil en declive, en uno de los mayores conglomerados de Estados Unidos. Hizo de la inversión a largo plazo su sello y donó miles de millones de dólares en acciones a obras benéficas. Murió el 1 de diciembre a los 96 años.',
-        source: '',
+        source: 'GettyImages',
         img: 'img/diciembre/warren-buffet.png'
       }
     ]
