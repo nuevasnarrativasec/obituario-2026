@@ -933,6 +933,9 @@ button {
     #marzo section:nth-child(6).fila--blanca .persona .persona__nombre{
       color:#A8903E;
     }
+    #marzo .fila--foto-derecha figure{
+      width: 80%;
+    }
 
 #abril{
       margin-bottom: 80px;
