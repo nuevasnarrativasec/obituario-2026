@@ -459,6 +459,10 @@ button {
   max-width: 480px;
 }
 
+.fila--feature .foto--feature:has(img[src*="frank-miller"]) {
+  width: 90%;
+}
+
 .fila--foto-izquierda { grid-template-areas: "foto texto"; }
 .fila--foto-derecha { grid-template-areas: "texto foto"; }
 
@@ -610,6 +614,10 @@ button {
 
   .fila--feature .foto--feature img {
     min-height: 0;
+  }
+
+  .fila--feature .foto--feature:has(img[src*="frank-miller"]) {
+    /*width: 75% !important;*/
   }
 
   .fila--feature .persona {
@@ -1098,6 +1106,10 @@ button {
 }
   #diciembre .fila--foto-derecha figure{
     width: 30% !important;
+  }
+  #diciembre .fila--feature .foto--feature:has(img[src*="frank-miller"]){
+    max-width: 500px;
+    width: 75%;
   }
 
 .main-footer{

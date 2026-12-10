@@ -466,7 +466,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'diciembre',
     label: 'Diciembre',
-    pattern: ['feature', 'feature'],
+    pattern: ['feature', 'feature', 'feature'],
     people: [
       {
         name: 'Michael Caine',
@@ -483,6 +483,14 @@ window.OBITUARIO_DATA = [
         bio: 'Conocido como el «Oráculo de Omaha», convirtió Berkshire Hathaway, una empresa textil en declive, en uno de los mayores conglomerados de Estados Unidos. Hizo de la inversión a largo plazo su sello y donó miles de millones de dólares en acciones a obras benéficas. Murió el 1 de diciembre a los 96 años.',
         source: 'GettyImages',
         img: 'img/diciembre/warren-buffet.png'
+      },
+      {
+        name: 'Frank Miller',
+        years: '(1957–2026)',
+        role: 'Historietista y director estadounidense',
+        bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
+        source: 'GettyImages',
+        img: 'img/diciembre/frank-miller.jpg'
       }
     ]
   }

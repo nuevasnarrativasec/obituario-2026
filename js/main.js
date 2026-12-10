@@ -97,7 +97,7 @@
     var firstRow = true;
     var noviembreSides = ['izquierda', 'derecha', 'izquierda', 'derecha'];
     var noviembreIndex = 0;
-    var diciembreSides = ['izquierda', 'derecha'];
+    var diciembreSides = ['izquierda', 'derecha', 'izquierda'];
     var diciembreIndex = 0;
     month.pattern.forEach(function (type) {
       if (type === 'feature') {
