@@ -59,7 +59,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'febrero',
     label: 'Febrero',
-    pattern: ['feature', 'duo', 'duo', 'feature'],
+    pattern: ['feature', 'duo', 'duo', 'duo'],
     people: [
       {
         name: 'James Van Der Beek',
@@ -108,6 +108,14 @@ window.OBITUARIO_DATA = [
         bio: 'Saltó a la fama con «Oh! Carol» y «Breaking Up Is Hard to Do». En los años setenta volvió a encabezar las listas de popularidad con «Laughter in the Rain».',
         source: 'AFP',
         img: 'img/febrero/neil-sedaka.png'
+      },
+      {
+        name: 'Eric Dane',
+        years: '(1972–2026)',
+        role: 'Actor estadounidense',
+        bio: 'Se hizo conocido como el cirujano Mark Sloan, apodado «McSteamy», en Grey’s Anatomy. También interpretó a Cal Jacobs en Euphoria y protagonizó The Last Ship. Tras hacer público su diagnóstico de esclerosis lateral amiotrófica (ELA), usó su visibilidad para dar a conocer la enfermedad. Falleció el 19 de febrero, a los 53 años.',
+        source: 'GettyImages',
+        img: 'img/febrero/eric-dane.jpg'
       }
     ]
   },
@@ -333,7 +341,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'setiembre',
     label: 'Setiembre',
-    pattern: ['feature', 'feature', 'duo', 'duo'],
+    pattern: ['feature', 'feature', 'duo', 'duo', 'feature'],
     people: [
       {
         name: 'Edith Barr',
@@ -382,6 +390,14 @@ window.OBITUARIO_DATA = [
         bio: 'Fue uno de los principales difusores de las tablas de Sarhua, tradición ayacuchana que representa en madera escenas de la vida familiar y comunal. Contribuyó a que esta pintura se conociera en Lima y en el extranjero.',
         source: 'Juan Ponce',
         img: 'img/setiembre/primitivo-evanan.jpg'
+      },
+      {
+        name: 'Gloria Steinem',
+        years: '(1934–2026)',
+        role: 'Periodista y activista feminista estadounidense',
+        bio: 'Cofundó la revista Ms., desde la que llevó a un público amplio debates sobre la igualdad salarial, los derechos reproductivos y la participación política de las mujeres. Fue una de las voces más reconocidas del movimiento feminista estadounidense. Falleció el 2 de setiembre, a los 92 años.',
+        source: 'AP',
+        img: 'img/setiembre/gloria-steinem.png'
       }
     ]
   },
@@ -466,7 +482,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'diciembre',
     label: 'Diciembre',
-    pattern: ['feature', 'feature', 'feature'],
+    pattern: ['feature', 'feature', 'feature', 'feature'],
     people: [
       {
         name: 'Michael Caine',
@@ -491,6 +507,14 @@ window.OBITUARIO_DATA = [
         bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
         source: 'GettyImages',
         img: 'img/diciembre/frank-miller.jpg'
+      },
+      {
+        name: 'Lee Majors',
+        years: '(1939–2026)',
+        role: 'Actor estadounidense',
+        bio: 'Interpretó al astronauta Steve Austin, reconstruido con implantes biónicos, en El hombre de los seis millones de dólares. En los años ochenta protagonizó The Fall Guy como Colt Seavers, un doble de riesgo que también trabajaba como cazarrecompensas. Falleció el 12 de diciembre, a los 87 años.',
+        source: 'AP',
+        img: 'img/diciembre/lee-majors.png'
       }
     ]
   }

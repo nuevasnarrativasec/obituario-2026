@@ -1030,6 +1030,19 @@ button {
         justify-content: end;
     }
 
+    /* Gloria Steinem: misma diagramación que Warren Buffett (diciembre) */
+    #setiembre .fila--feature:has(img[src*="gloria-steinem"]){
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    #setiembre .fila--feature .foto--feature:has(img[src*="gloria-steinem"]){
+        max-width: 400px;
+        width: 30%;
+    }
+    #setiembre .fila--feature:has(img[src*="gloria-steinem"]) .persona__nombre{
+        max-width: 70%;
+    }
+
     #setiembre section:nth-child(1).fila--feature img {
         border: 6px solid #A8903E;
     }
@@ -1104,7 +1117,7 @@ button {
 #diciembre{
       margin-bottom: 80px;
 }
-  #diciembre .fila--foto-derecha figure{
+  #diciembre .fila--foto-derecha:has(img[src*="warren-buffet"]) figure{
     width: 30% !important;
   }
   #diciembre .fila--feature .foto--feature:has(img[src*="frank-miller"]){
@@ -1271,7 +1284,7 @@ button {
     #noviembre section.fila--foto-izquierda:nth-child(4) img{
               border-radius: 20px;
     }
-    #diciembre .fila--foto-derecha figure{
+    #diciembre .fila--foto-derecha:has(img[src*="warren-buffet"]) figure{
       width: 60% !important;
     }
 
@@ -1334,6 +1347,9 @@ button {
     }
     #enero .fila--blanca, #febrero .fila--blanca, #marzo .fila--blanca, #abril .fila--blanca, #junio .fila--blanca, #julio .fila--blanca, #agosto .fila--blanca, #setiembre .fila--blanca, #octubre .fila--blanca{
         scale: .95;
+    }
+    #setiembre .fila--blanca:has(img[src*="gloria-steinem"]){
+        scale: 1;
     }
 }
 
