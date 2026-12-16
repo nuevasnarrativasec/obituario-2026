@@ -1314,6 +1314,12 @@ button {
       width: 60% !important;
     }
 
+    #abril .duo-card:nth-child(2) img,
+    #mayo .duo-card:nth-child(2) img{
+          border: 6px solid #A8903E;
+              border-radius: 18px;
+    }
+
 }
 
 @media only screen and (max-width: 768px) {
