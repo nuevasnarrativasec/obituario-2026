@@ -11,7 +11,6 @@
   var panelLista = document.getElementById('panel-meses-lista');
 
   var featureSide = 0; // alterna izquierda/derecha entre TODAS las filas "feature" de la página
-  var duoShape = 0; // alterna circulo/cuadrado entre TODAS las filas "duo" de la página
 
   // Lados fijos por mes para las filas "feature": preserva la diagramación original
   // de cada mes (y el CSS por #mes que depende de ella) aunque cambie la cantidad
@@ -19,8 +18,9 @@
   var FEATURE_SIDES = {
     enero: ['izquierda', 'derecha'],
     febrero: ['izquierda'],
-    marzo: ['izquierda', 'derecha', 'izquierda'],
+    marzo: ['izquierda', 'derecha', 'izquierda', 'derecha'],
     abril: ['derecha'],
+    mayo: ['izquierda'],
     junio: ['izquierda'],
     julio: ['derecha'],
     agosto: ['izquierda'],
@@ -28,6 +28,22 @@
     octubre: ['derecha', 'izquierda'],
     noviembre: ['izquierda', 'derecha', 'izquierda', 'derecha'],
     diciembre: ['izquierda', 'derecha', 'izquierda', 'derecha']
+  };
+
+  // Formas fijas por mes para las filas "duo" (mismo motivo que FEATURE_SIDES):
+  // antes se alternaban con un contador global, así que agregar o quitar un dúo
+  // en un mes corría la forma de todos los meses siguientes (p. ej. el descuadre
+  // en octubre al agregar a Bonnie Tyler y Sam Neill en julio).
+  var DUO_SHAPES = {
+    enero: ['circulo', 'cuadrado'],
+    abril: ['circulo'],
+    febrero: ['circulo', 'cuadrado', 'circulo'],
+    marzo: ['circulo', 'cuadrado'],
+    junio: ['circulo', 'cuadrado'],
+    julio: ['circulo', 'cuadrado', 'circulo'],
+    agosto: ['circulo', 'cuadrado'],
+    setiembre: ['circulo', 'cuadrado'],
+    octubre: ['circulo', 'circulo']
   };
 
   function el(tag, className, html) {
@@ -89,9 +105,7 @@
     return row;
   }
 
-  function buildDuoRow(people, forceShape) {
-    var shape = forceShape || (duoShape % 2 === 0 ? 'circulo' : 'cuadrado');
-    if (!forceShape) duoShape++;
+  function buildDuoRow(shape, people) {
     var row = el('section', 'fila fila--duo fila--duo-' + shape + ' fila--blanca');
     people.forEach(function (person) {
       var card = el('div', 'duo-card');
@@ -114,8 +128,8 @@
     var firstRow = true;
     var monthSides = FEATURE_SIDES[month.id] || [];
     var sideIndex = 0;
-    var febreroDuoShapes = ['circulo', 'cuadrado', 'circulo'];
-    var febreroDuoIndex = 0;
+    var monthDuoShapes = DUO_SHAPES[month.id] || [];
+    var duoIndex = 0;
     month.pattern.forEach(function (type) {
       if (type === 'feature') {
         var p = people.shift();
@@ -125,8 +139,9 @@
       } else if (type === 'duo') {
         var pair = [people.shift(), people.shift()].filter(Boolean);
         if (!pair.length) return;
-        var forceShape = month.id === 'febrero' ? febreroDuoShapes[febreroDuoIndex++] : null;
-        section.appendChild(buildDuoRow(pair, forceShape));
+        var shape = monthDuoShapes[duoIndex] || (duoIndex % 2 === 0 ? 'circulo' : 'cuadrado');
+        duoIndex++;
+        section.appendChild(buildDuoRow(shape, pair));
       }
       firstRow = false;
     });

@@ -122,7 +122,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'marzo',
     label: 'Marzo',
-    pattern: ['feature', 'feature', 'duo', 'duo', 'feature'],
+    pattern: ['feature', 'feature', 'duo', 'duo', 'feature', 'feature'],
     people: [
       {
         name: 'Alfredo Bryce Echenique',
@@ -179,13 +179,21 @@ window.OBITUARIO_DATA = [
         bio: 'Acompañó a Chabuca Granda y desarrolló buena parte de su carrera en Argentina, donde formó el trío Vitale–Baraj–González. También tocó con Mercedes Sosa y Fito Páez.',
         source: 'Nancy Chappell',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/marzo/lucho-gonzalez.jpg'
+      },
+      {
+        name: 'Jorge Núñez del Prado',
+        years: '(1936–2026)',
+        role: 'Músico y compositor peruano',
+        bio: 'Acordeonista nacido en Paucartambo, Cusco, cofundó el trío Los Campesinos, con el que difundió el huaino del sur andino. Entre sus composiciones figuran «Profesorita» y «Linda andahuaylina». Falleció el 12 de marzo, a los 89 años. El Ministerio de Cultura lo distinguió póstumamente como Personalidad Meritoria de la Cultura.',
+        source: 'EFE',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/marzo/jorge-nunez-del-prado.jpg'
       }
     ]
   },
   {
     id: 'abril',
     label: 'Abril',
-    pattern: ['feature'],
+    pattern: ['feature', 'duo'],
     people: [
       {
         name: 'José María «Chema» Salcedo',
@@ -194,6 +202,37 @@ window.OBITUARIO_DATA = [
         bio: 'Nació en Bilbao y desarrolló su carrera en el Perú, donde fue una de las voces de RPP durante más de dos décadas. También condujo programas en PBO Radio, enseñó en la universidad y escribió Inútil es decir que te he olvidado.',
         source: 'Archivo histórico El Comercio',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/jose-maria-chema-salcedo.png'
+      },
+      {
+        name: 'Patrick Muldoon',
+        years: '(1968–2026)',
+        role: 'Actor estadounidense',
+        bio: 'Se hizo conocido en la televisión de los años noventa como Austin Reed en Days of Our Lives y Richard Hart en Melrose Place. En el cine interpretó al piloto Zander Barcalow en Starship Troopers, de Paul Verhoeven. Falleció el 19 de abril, a los 57 años.',
+        source: 'La Nación GDA',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/patrick-muldoon.jpg'
+      },
+      {
+        name: 'Dante Castro',
+        years: '(1959–2026)',
+        role: 'Escritor y docente peruano',
+        bio: 'El narrador chalaco ganó el Premio Casa de las Américas en 1992 con Tierra de pishtacos. En libros como Parte de combate y Cuando hablan los muertos, abordó la violencia política y los conflictos sociales del Perú. Falleció el 13 de abril.',
+        source: 'GettyImages',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/dante-castro.png'
+      }
+    ]
+  },
+  {
+    id: 'mayo',
+    label: 'Mayo',
+    pattern: ['feature'],
+    people: [
+      {
+        name: 'Carlos Oliva Neyra',
+        years: '(1964–2026)',
+        role: 'Economista peruano',
+        bio: 'Fue ministro de Economía y Finanzas durante el gobierno de Martín Vizcarra y presidió el Consejo Fiscal entre 2020 y 2024. Al momento de su fallecimiento, era vicepresidente del directorio del Banco Central de Reserva del Perú. Falleció el 27 de mayo, a los 61 años.',
+        source: 'Alessandro Currarino / El Comercio',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/carlos-oliva-neyra.png'
       }
     ]
   },
@@ -247,7 +286,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'julio',
     label: 'Julio',
-    pattern: ['feature', 'duo', 'duo'],
+    pattern: ['feature', 'duo', 'duo', 'duo'],
     people: [
       {
         name: 'Cronwell Jara',
@@ -288,7 +327,23 @@ window.OBITUARIO_DATA = [
         bio: 'Obrero y autodidacta, llevó a la poesía la experiencia de los trabajadores y los barrios populares. Formó el Grupo Intelectual Primero de Mayo y publicó libros como Invasión poderosa y Rebuzno propio.',
         source: 'Cesar Campos',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/leoncio-bueno.jpg'
-      }      
+      },
+      {
+        name: 'Bonnie Tyler',
+        years: '(1951–2026)',
+        role: 'Cantante galesa',
+        bio: 'Su voz rasposa la hizo reconocible desde «It’s a Heartache». En los años ochenta encabezó las listas con «Total Eclipse of the Heart» y popularizó «Holding Out for a Hero», incluida en la banda sonora de Footloose. Falleció el 8 de julio, a los 75 años.',
+        source: 'GettyImages',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/bonnie-tyler.jpg'
+      },
+      {
+        name: 'Sam Neill',
+        years: '(1947–2026)',
+        role: 'Actor neozelandés',
+        bio: 'Interpretó al paleontólogo Alan Grant en Jurassic Park, de Steven Spielberg. Ese mismo año encarnó al esposo de Ada en El piano, de Jane Campion. Décadas después llegó a otra generación de espectadores como el inspector Chester Campbell en Peaky Blinders. Falleció el 13 de julio, a los 78 años.',
+        source: 'AP',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/sam-neill.jpg'
+      }
     ]
   },
   {
@@ -404,7 +459,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'octubre',
     label: 'Octubre',
-    pattern: ['feature', 'duo', 'feature'],
+    pattern: ['feature', 'duo', 'feature', 'duo'],
     people: [
       {
         name: 'Patrick Stewart',
@@ -437,6 +492,22 @@ window.OBITUARIO_DATA = [
         bio: 'El músico tarmeño Pascual Coronado Capcha, conocido como el «Rey de la Carretera Central», fue una figura de la cumbia andina. Entre sus temas más recordados figuran «Si me ibas a dejar», «Los hombres también lloran» y «Amor de pobre».',
         source: 'Diario Trome',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/pascualillo-coronado.jpg'
+      },
+      {
+        name: 'RJ Mitte',
+        years: '(1992–2026)',
+        role: 'Actor y activista estadounidense',
+        bio: 'Interpretó a Walter «Flynn» White Jr. en Breaking Bad. Al igual que su personaje, vivía con parálisis cerebral. Fuera de la pantalla, defendió los derechos de las personas con discapacidad y abogó por una mayor representación en la industria audiovisual. Falleció el 12 de octubre, a los 34 años.',
+        source: 'Alessandro Currarino',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/rj-mitte.jpg'
+      },
+      {
+        name: 'Tom Skerritt',
+        years: '(1933–2026)',
+        role: 'Actor estadounidense',
+        bio: 'Fue el capitán Dallas en Alien y el instructor de vuelo «Viper» en Top Gun. En televisión ganó un Emmy por interpretar al sheriff Jimmy Brock en Picket Fences. Falleció el 21 de octubre, a los 93 años.',
+        source: 'Sheyla Enriquez',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/tom-skerritt.jpg'
       }
     ]
   },

@@ -7,7 +7,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="https://obituario-2026.nuevasnarrativas-ec.workers.dev/css/style.css?v10">
+    <link rel="stylesheet" href="./css/style.css?v10">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,6 +74,33 @@
         }
         .tp-modal-open{
             overflow: auto !important;
+        }
+
+        /** ARC */
+        #noviembre .fila--feature .persona .persona__rol {
+            margin-top: 0;
+        }
+        #octubre .duo-card .persona__rol{
+            margin-top: 2px;
+        }
+        .persona__anios,
+        #marzo section:nth-child(6).fila--blanca .persona .persona__nombre{
+            margin-bottom: 6px;
+        }
+        #marzo .fila--foto-derecha .persona .persona__rol{
+            margin-top: -3px;
+        }
+        .ctn-footer ul li{
+            margin-bottom: 10px;
+        }
+
+        @media only screen and (max-width: 1023px){
+            .panel-meses{
+                padding-top: 80px;
+            }
+            .tab-meses{
+                top: 90px;
+            }
         }
     </style>
 
@@ -177,7 +204,7 @@
     </div>
 
 
-    <script src="https://obituario-2026.nuevasnarrativas-ec.workers.dev/js/data.js?v2"></script>
-    <script src="https://obituario-2026.nuevasnarrativas-ec.workers.dev/js/main.js?v2"></script>
+    <script src="./js/data.js?v2"></script>
+    <script src="./js/main.js?v2"></script>
 </body>
 </html>
