@@ -22,7 +22,7 @@
     abril: ['derecha'],
     mayo: ['izquierda'],
     junio: ['izquierda'],
-    julio: ['derecha'],
+    julio: ['derecha', 'derecha'],
     agosto: ['izquierda'],
     setiembre: ['derecha', 'izquierda', 'derecha'],
     octubre: ['derecha', 'izquierda'],

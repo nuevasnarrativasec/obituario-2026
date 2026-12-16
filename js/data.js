@@ -302,7 +302,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'julio',
     label: 'Julio',
-    pattern: ['feature', 'duo', 'duo', 'duo'],
+    pattern: ['feature', 'duo', 'duo', 'duo', 'feature'],
     people: [
       {
         name: 'Cronwell Jara',
@@ -359,6 +359,14 @@ window.OBITUARIO_DATA = [
         bio: 'Interpretó al paleontólogo Alan Grant en Jurassic Park, de Steven Spielberg. Ese mismo año encarnó al esposo de Ada en El piano, de Jane Campion. Décadas después llegó a otra generación de espectadores como el inspector Chester Campbell en Peaky Blinders. Falleció el 13 de julio, a los 78 años.',
         source: 'AP',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/sam-neill.png'
+      },
+      {
+        name: 'Franco Baresi',
+        years: '(1960–2026)',
+        role: 'Futbolista italiano',
+        bio: 'Disputó toda su carrera de clubes en el AC Milan, al que capitaneó durante 15 temporadas y con el que ganó tres Copas de Europa. Integró la selección italiana campeona del mundo en España 1982 y fue capitán del equipo que llegó a la final de Estados Unidos 1994. Falleció el 31 de julio, a los 66 años.',
+        source: 'EFE',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/franco-baresi.jpg'
       }
     ]
   },

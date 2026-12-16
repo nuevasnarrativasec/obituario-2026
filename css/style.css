@@ -754,6 +754,7 @@ button {
     #febrero .fila--blanca,
     #marzo .fila--blanca,
     #abril .fila--blanca,
+    #mayo .fila--blanca,
     #junio .fila--blanca,
     #julio .fila--blanca,
     #agosto .fila--blanca,
@@ -950,6 +951,12 @@ button {
     #marzo section:nth-child(7).fila--blanca .persona .persona__nombre{
       color:#A8903E;
     }
+    #marzo .fila--feature:has(img[src*="jurgen-habermas"]){
+      max-width: 1000px;
+    }
+    #julio .fila--feature:has(img[src*="franco-baresi"]){
+      max-width: 1000px;
+    }
     #marzo .fila--foto-derecha figure{
       width: 80%;
     }
@@ -991,7 +998,8 @@ button {
     #mayo section:nth-child(1).fila--feature .persona .persona__nombre {
         color: #A8903E;
     }
-    #abril .duo-card:nth-child(2) .persona__nombre{
+    #abril .duo-card:nth-child(2) .persona__nombre,
+    #mayo .duo-card:nth-child(2) .persona__nombre{
       color:#A8903E;
     }
 
