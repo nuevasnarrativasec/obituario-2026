@@ -209,7 +209,7 @@ window.OBITUARIO_DATA = [
         role: 'Actor estadounidense',
         bio: 'Se hizo conocido en la televisión de los años noventa como Austin Reed en Days of Our Lives y Richard Hart en Melrose Place. En el cine interpretó al piloto Zander Barcalow en Starship Troopers, de Paul Verhoeven. Falleció el 19 de abril, a los 57 años.',
         source: 'La Nación GDA',
-        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/patrick-muldoon.jpg'
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/patrick-muldoon.png'
       },
       {
         name: 'Dante Castro',
@@ -334,7 +334,7 @@ window.OBITUARIO_DATA = [
         role: 'Cantante galesa',
         bio: 'Su voz rasposa la hizo reconocible desde «It’s a Heartache». En los años ochenta encabezó las listas con «Total Eclipse of the Heart» y popularizó «Holding Out for a Hero», incluida en la banda sonora de Footloose. Falleció el 8 de julio, a los 75 años.',
         source: 'GettyImages',
-        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/bonnie-tyler.jpg'
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/bonnie-tyler.png'
       },
       {
         name: 'Sam Neill',
@@ -342,7 +342,7 @@ window.OBITUARIO_DATA = [
         role: 'Actor neozelandés',
         bio: 'Interpretó al paleontólogo Alan Grant en Jurassic Park, de Steven Spielberg. Ese mismo año encarnó al esposo de Ada en El piano, de Jane Campion. Décadas después llegó a otra generación de espectadores como el inspector Chester Campbell en Peaky Blinders. Falleció el 13 de julio, a los 78 años.',
         source: 'AP',
-        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/sam-neill.jpg'
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/sam-neill.png'
       }
     ]
   },
