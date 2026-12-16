@@ -224,7 +224,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'mayo',
     label: 'Mayo',
-    pattern: ['feature'],
+    pattern: ['feature', 'duo'],
     people: [
       {
         name: 'Carlos Oliva Neyra',
@@ -233,6 +233,22 @@ window.OBITUARIO_DATA = [
         bio: 'Fue ministro de Economía y Finanzas durante el gobierno de Martín Vizcarra y presidió el Consejo Fiscal entre 2020 y 2024. Al momento de su fallecimiento, era vicepresidente del directorio del Banco Central de Reserva del Perú. Falleció el 27 de mayo, a los 61 años.',
         source: 'Alessandro Currarino / El Comercio',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/carlos-oliva-neyra.png'
+      },
+      {
+        name: 'Ted Turner',
+        years: '(1938–2026)',
+        role: 'Empresario estadounidense de medios',
+        bio: 'Fundó CNN en 1980 y apostó por transmitir noticias las 24 horas del día. El canal cambió el ritmo de la cobertura televisiva y consolidó un modelo que se extendió a otros países. Falleció el 6 de mayo, a los 87 años.',
+        source: 'AP',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/ted-turner.jpg'
+      },
+      {
+        name: 'Miguel Portanova',
+        years: '(1942–2026)',
+        role: 'Periodista y narrador deportivo peruano',
+        bio: 'Fue una de las voces emblemáticas de Ovación, donde trabajó junto a Alfonso «Pocho» Rospigliosi. En más de cinco décadas de trayectoria cubrió doce ediciones de los Juegos Olímpicos, desde Múnich 1972 hasta Río 2016. Falleció el 27 de mayo, a los 84 años.',
+        source: 'GettyImages',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/miguel-portanova.png'
       }
     ]
   },

@@ -37,6 +37,7 @@
   var DUO_SHAPES = {
     enero: ['circulo', 'cuadrado'],
     abril: ['circulo'],
+    mayo: ['circulo'],
     febrero: ['circulo', 'cuadrado', 'circulo'],
     marzo: ['circulo', 'cuadrado'],
     junio: ['circulo', 'cuadrado'],
