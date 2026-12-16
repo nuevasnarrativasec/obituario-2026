@@ -185,7 +185,7 @@ window.OBITUARIO_DATA = [
         years: '(1936–2026)',
         role: 'Músico y compositor peruano',
         bio: 'Acordeonista nacido en Paucartambo, Cusco, cofundó el trío Los Campesinos, con el que difundió el huaino del sur andino. Entre sus composiciones figuran «Profesorita» y «Linda andahuaylina». Falleció el 12 de marzo, a los 89 años. El Ministerio de Cultura lo distinguió póstumamente como Personalidad Meritoria de la Cultura.',
-        source: 'EFE',
+        source: 'Universidad Andina del Cusco',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/marzo/jorge-nunez-del-prado.jpg'
       }
     ]
@@ -216,7 +216,7 @@ window.OBITUARIO_DATA = [
         years: '(1959–2026)',
         role: 'Escritor y docente peruano',
         bio: 'El narrador chalaco ganó el Premio Casa de las Américas en 1992 con Tierra de pishtacos. En libros como Parte de combate y Cuando hablan los muertos, abordó la violencia política y los conflictos sociales del Perú. Falleció el 13 de abril.',
-        source: 'GettyImages',
+        source: 'ANDINA',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/dante-castro.png'
       }
     ]
@@ -247,7 +247,7 @@ window.OBITUARIO_DATA = [
         years: '(1942–2026)',
         role: 'Periodista y narrador deportivo peruano',
         bio: 'Fue una de las voces emblemáticas de Ovación, donde trabajó junto a Alfonso «Pocho» Rospigliosi. En más de cinco décadas de trayectoria cubrió doce ediciones de los Juegos Olímpicos, desde Múnich 1972 hasta Río 2016. Falleció el 27 de mayo, a los 84 años.',
-        source: 'GettyImages',
+        source: 'Giancarlo Shibayama | El Comercio',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/miguel-portanova.png'
       }
     ]
@@ -349,7 +349,7 @@ window.OBITUARIO_DATA = [
         years: '(1951–2026)',
         role: 'Cantante galesa',
         bio: 'Su voz rasposa la hizo reconocible desde «It’s a Heartache». En los años ochenta encabezó las listas con «Total Eclipse of the Heart» y popularizó «Holding Out for a Hero», incluida en la banda sonora de Footloose. Falleció el 8 de julio, a los 75 años.',
-        source: 'GettyImages',
+        source: 'AP',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/bonnie-tyler.png'
       },
       {
@@ -365,7 +365,7 @@ window.OBITUARIO_DATA = [
         years: '(1960–2026)',
         role: 'Futbolista italiano',
         bio: 'Disputó toda su carrera de clubes en el AC Milan, al que capitaneó durante 15 temporadas y con el que ganó tres Copas de Europa. Integró la selección italiana campeona del mundo en España 1982 y fue capitán del equipo que llegó a la final de Estados Unidos 1994. Falleció el 31 de julio, a los 66 años.',
-        source: 'EFE',
+        source: 'AFP',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/franco-baresi.jpg'
       }
     ]
