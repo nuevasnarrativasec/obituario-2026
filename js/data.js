@@ -240,7 +240,7 @@ window.OBITUARIO_DATA = [
         role: 'Empresario estadounidense de medios',
         bio: 'Fundó CNN en 1980 y apostó por transmitir noticias las 24 horas del día. El canal cambió el ritmo de la cobertura televisiva y consolidó un modelo que se extendió a otros países. Falleció el 6 de mayo, a los 87 años.',
         source: 'AP',
-        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/ted-turner.jpg'
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/ted-turner.png'
       },
       {
         name: 'Miguel Portanova',
