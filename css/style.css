@@ -1103,13 +1103,16 @@ button {
     }
     #octubre .fila--foto-izquierda .foto--feature{
       border: 6px solid #A8903E;
-          width: 35%;
+      width: 35%;
     }
     #octubre .fila--foto-izquierda .foto--feature img{
       border-radius: 0;
     }
     #octubre .fila--foto-izquierda .persona__nombre{
       color: #A8903E;
+    }
+    #octubre .fila--duo-circulo .duo-card:nth-child(2) img{
+      border: 6px solid #A8903E;
     }
 
 #noviembre{
