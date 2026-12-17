@@ -522,7 +522,7 @@ window.OBITUARIO_DATA = [
         years: '(1992–2026)',
         role: 'Actor y activista estadounidense',
         bio: 'Interpretó a Walter «Flynn» White Jr. en Breaking Bad. Al igual que su personaje, vivía con parálisis cerebral. Fuera de la pantalla, defendió los derechos de las personas con discapacidad y abogó por una mayor representación en la industria audiovisual. Falleció el 12 de octubre, a los 34 años.',
-        source: 'Alessandro Currarino',
+        source: 'GettyImages',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/rj-mitte.png'
       },
       {
@@ -530,7 +530,7 @@ window.OBITUARIO_DATA = [
         years: '(1933–2026)',
         role: 'Actor estadounidense',
         bio: 'Fue el capitán Dallas en Alien y el instructor de vuelo «Viper» en Top Gun. En televisión ganó un Emmy por interpretar al sheriff Jimmy Brock en Picket Fences. Falleció el 21 de octubre, a los 93 años.',
-        source: 'Sheyla Enriquez',
+        source: 'GettyImages',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/tom-skerritt.png'
       }
     ]
