@@ -1111,7 +1111,7 @@ button {
     #octubre .fila--foto-izquierda .persona__nombre{
       color: #A8903E;
     }
-    #octubre .fila--duo-circulo .duo-card:nth-child(2) img{
+    #octubre .fila--duo-circulo .duo-card img[src*="maria-abaddon"]{
       border: 6px solid #A8903E;
     }
 
