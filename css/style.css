@@ -1114,6 +1114,9 @@ button {
     #octubre .fila--duo-circulo .duo-card img[src*="maria-abaddon"]{
       border: 6px solid #A8903E;
     }
+    #octubre .fila--duo-circulo .duo-card:has(img[src*="maria-abaddon"]) .persona__nombre{
+      color: #A8903E;
+    }
 
 #noviembre{
       margin-bottom: 80px;
