@@ -568,7 +568,7 @@ window.OBITUARIO_DATA = [
         name: 'Mike Love',
         years: '(1941–2026)',
         role: 'Vocalista y fundador de The Beach Boys',
-        bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
+        bio: 'Cofundador y vocalista de The Beach Boys. Su voz quedó asociada a canciones como «California Girls», uno de los grandes éxitos de la banda.',
         source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/noviembre/mike-love.png'
       }
