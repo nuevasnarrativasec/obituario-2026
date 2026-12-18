@@ -66,7 +66,7 @@ window.OBITUARIO_DATA = [
         years: '(1977–2026)',
         role: 'Actor estadounidense',
         bio: 'Se hizo conocido como Dawson Leery, el adolescente aficionado al cine que dio nombre a Dawson’s Creek. También protagonizó Varsity Blues, sobre un equipo de fútbol americano escolar en Texas.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/febrero/james-van-der-beek.png'
       },
       {
@@ -74,7 +74,7 @@ window.OBITUARIO_DATA = [
         years: '(1933–2026)',
         role: 'Escritor neerlandés',
         bio: 'Autor de la novela Rituales, fue también un referente de la literatura de viajes. En El desvío a Santiago recorrió España y escribió sobre su historia, su arte y sus ciudades.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/febrero/cees-nooteboom.jpg'
       },
       {
@@ -114,7 +114,7 @@ window.OBITUARIO_DATA = [
         years: '(1972–2026)',
         role: 'Actor estadounidense',
         bio: 'Se hizo conocido como el cirujano Mark Sloan, apodado «McSteamy», en Grey’s Anatomy. También interpretó a Cal Jacobs en Euphoria y protagonizó The Last Ship. Tras hacer público su diagnóstico de esclerosis lateral amiotrófica (ELA), usó su visibilidad para dar a conocer la enfermedad. Falleció el 19 de febrero, a los 53 años.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/febrero/eric-dane.jpg'
       }
     ]
@@ -153,7 +153,7 @@ window.OBITUARIO_DATA = [
         years: '(1940–2026)',
         role: 'Actor y artista marcial estadounidense',
         bio: 'Su combate con Bruce Lee en El furor del dragón lo dio a conocer entre los aficionados al cine de artes marciales. Se convirtió en estrella del cine de acción y protagonizó la serie Walker, Texas Ranger.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/marzo/chuck-norris.jpg'
       },
       {
@@ -161,7 +161,7 @@ window.OBITUARIO_DATA = [
         years: '(1962–2026)',
         role: 'Comediante e imitador peruano',
         bio: 'Se hizo conocido por sus imitaciones en la televisión, en programas como Risas y salsa y Recargados de risa. En la radio fue una de las voces de Los Chistosos, de RPP.',
-        source: 'Alessandro Currarino',
+        source: 'Alessandro Currarino | El Comercio',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/marzo/manolo-rojas.jpg'
       },
       {
@@ -185,7 +185,7 @@ window.OBITUARIO_DATA = [
         years: '(1936–2026)',
         role: 'Músico y compositor peruano',
         bio: 'Acordeonista nacido en Paucartambo, Cusco, cofundó el trío Los Campesinos, con el que difundió el huaino del sur andino. Entre sus composiciones figuran «Profesorita» y «Linda andahuaylina». Falleció el 12 de marzo, a los 89 años. El Ministerio de Cultura lo distinguió póstumamente como Personalidad Meritoria de la Cultura.',
-        source: 'Universidad Andina del Cusco',
+        source: 'Facebook / Universidad Andina del Cusco',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/marzo/jorge-nunez-del-prado.jpg'
       }
     ]
@@ -278,7 +278,7 @@ window.OBITUARIO_DATA = [
         years: '(1993–2026)',
         role: 'Cantante y productor estadounidense',
         bio: 'Ganó popularidad con «Alien Boy» y «Life Goes On», y convirtió sus videoclips humorísticos en parte de su identidad artística. Murió en una colisión de helicópteros en Río de Janeiro.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/junio/oliver-tree.jpg'
       },
       {
@@ -317,7 +317,7 @@ window.OBITUARIO_DATA = [
         years: '(1975–2026)',
         role: 'DJ y productor francés',
         bio: 'Vincent Belorgey alcanzó notoriedad internacional con «Nightcall», el tema que abre Drive. En OutRun reunió sintetizadores y referencias al cine y los videojuegos de los años ochenta.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/kavinsky.jpg'
       },
       {
@@ -412,7 +412,7 @@ window.OBITUARIO_DATA = [
         years: '(1929–2026)',
         role: 'Artista japonesa',
         bio: 'Hizo de los lunares y las calabazas sus motivos más reconocibles. En sus salas de espejos infinitos, las luces y los reflejos convierten un espacio cerrado en un entorno que parece no terminar.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/agosto/yayoi-kusama.jpg'
       }        
     ]
@@ -451,7 +451,7 @@ window.OBITUARIO_DATA = [
         years: '(1957–2026)',
         role: 'Cantante francesa',
         bio: 'Formó con Fred Chichin el dúo Les Rita Mitsouko. Su voz y su presencia teatral marcaron «Marcia Baïla» y «C’est comme ça», dos éxitos del pop francés de los años ochenta.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/setiembre/catherine-ringer.jpg'
       },
       {
@@ -522,7 +522,7 @@ window.OBITUARIO_DATA = [
         years: '(1992–2026)',
         role: 'Actor y activista estadounidense',
         bio: 'Interpretó a Walter «Flynn» White Jr. en Breaking Bad. Al igual que su personaje, vivía con parálisis cerebral. Fuera de la pantalla, defendió los derechos de las personas con discapacidad y abogó por una mayor representación en la industria audiovisual. Falleció el 12 de octubre, a los 34 años.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/rj-mitte.png'
       },
       {
@@ -530,7 +530,7 @@ window.OBITUARIO_DATA = [
         years: '(1933–2026)',
         role: 'Actor estadounidense',
         bio: 'Fue el capitán Dallas en Alien y el instructor de vuelo «Viper» en Top Gun. En televisión ganó un Emmy por interpretar al sheriff Jimmy Brock en Picket Fences. Falleció el 21 de octubre, a los 93 años.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/tom-skerritt.png'
       }
     ]
@@ -569,7 +569,7 @@ window.OBITUARIO_DATA = [
         years: '(1941–2026)',
         role: 'Vocalista y fundador de The Beach Boys',
         bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/noviembre/mike-love.png'
       }
     ]
@@ -600,7 +600,7 @@ window.OBITUARIO_DATA = [
         years: '(1957–2026)',
         role: 'Historietista y director estadounidense',
         bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/diciembre/frank-miller.jpg'
       },
       {
