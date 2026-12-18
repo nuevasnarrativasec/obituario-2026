@@ -404,7 +404,7 @@ window.OBITUARIO_DATA = [
         years: '(1946–2026)',
         role: 'Actor británico',
         bio: 'Encarnó al doctor Frank-N-Furter en The Rocky Horror Picture Show y al payaso Pennywise en la miniserie It. También interpretó al mayordomo Wadsworth en Clue.',
-        source: 'GettyImages',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/agosto/tim-curry.jpg'
       },
       {
