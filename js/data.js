@@ -200,7 +200,7 @@ window.OBITUARIO_DATA = [
         years: '(1946–2026)',
         role: 'Periodista y escritor hispanoperuano',
         bio: 'Nació en Bilbao y desarrolló su carrera en el Perú, donde fue una de las voces de RPP durante más de dos décadas. También condujo programas en PBO Radio, enseñó en la universidad y escribió Inútil es decir que te he olvidado.',
-        source: 'Archivo histórico El Comercio',
+        source: 'Tiffani Ángeles',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/jose-maria-chema-salcedo.png'
       },
       {
@@ -561,7 +561,7 @@ window.OBITUARIO_DATA = [
         years: '(1948–2026)',
         role: 'Economista y directora de empresas peruana',
         bio: 'Fue la primera mujer en ocupar un viceministerio en el Perú, al asumir el de Comercio. Presidió el directorio de AFP Integra durante más de una década e integró los de Empresa Editora El Comercio y Plural TV.',
-        source: 'El Comercio',
+        source: 'AFP Integra',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/noviembre/maria-jesus-mayu-hume.jpg'
       },
       {
@@ -616,7 +616,7 @@ window.OBITUARIO_DATA = [
         years: '(1949–2026)',
         role: 'Escritor, docente e investigador peruano',
         bio: 'Fue docente y vicerrector de Investigación de la Universidad Nacional de Educación La Cantuta. Dedicó su obra a difundir la memoria y la cultura afroperuanas. Entre sus libros figuran Las negras noches del dolor y La maestra de Jecumbuy.',
-        source: 'Facebook',
+        source: 'Consuelo Vargas | Archivo El Comercio',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/diciembre/cheche-campos.png'
       }
     ]
