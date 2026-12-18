@@ -599,7 +599,7 @@ window.OBITUARIO_DATA = [
         name: 'Frank Miller',
         years: '(1957–2026)',
         role: 'Historietista y director estadounidense',
-        bio: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966.',
+        bio: 'Frank Miller fue un historietista, guionista y director estadounidense, considerado una de las figuras más influyentes del cómic moderno. Revolucionó el universo de Batman con The Dark Knight Returns y dejó una huella imborrable con obras como Sin City, 300 y Daredevil. Su estética oscura y narrativa cinematográfica transformaron la manera de contar historias en viñetas.',
         source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/diciembre/frank-miller.jpg'
       },
