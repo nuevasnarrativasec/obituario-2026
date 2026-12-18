@@ -208,7 +208,7 @@ window.OBITUARIO_DATA = [
         years: '(1968–2026)',
         role: 'Actor estadounidense',
         bio: 'Se hizo conocido en la televisión de los años noventa como Austin Reed en Days of Our Lives y Richard Hart en Melrose Place. En el cine interpretó al piloto Zander Barcalow en Starship Troopers, de Paul Verhoeven. Falleció el 19 de abril, a los 57 años.',
-        source: 'La Nación GDA',
+        source: 'Getty Images',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/abril/patrick-muldoon.png'
       },
       {
@@ -286,7 +286,7 @@ window.OBITUARIO_DATA = [
         years: '(2002–2026)',
         role: 'Creador de contenido argentino',
         bio: 'Gaspar Prim Díaz se hizo popular en YouTube con entrevistas callejeras en las que sorprendía a desconocidos con preguntas incómodas y humor absurdo. Murió en la misma colisión de helicópteros que Oliver Tree, en Río de Janeiro.',
-        source: 'Facebook Gaspi',
+        source: 'Facebook / Gaspi',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/junio/gaspi.jpg'
       },
       {
@@ -333,7 +333,7 @@ window.OBITUARIO_DATA = [
         years: '(1930–2026)',
         role: 'Compositor y percusionista peruano',
         bio: 'Conocido como el «Rey del Festejo», compuso «Negrito Chinchiví», «En el galpón» y «La comadre Cocoliche», piezas que pasaron al repertorio de la música afroperuana.',
-        source: 'Archivo histórico El Comercio',
+        source: 'José Rojas',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/pepe-villalobos-cavero.jpg'
       },
       {
@@ -514,7 +514,7 @@ window.OBITUARIO_DATA = [
         years: '(1959–2026)',
         role: 'Cantante y compositor peruano',
         bio: 'El músico tarmeño Pascual Coronado Capcha, conocido como el «Rey de la Carretera Central», fue una figura de la cumbia andina. Entre sus temas más recordados figuran «Si me ibas a dejar», «Los hombres también lloran» y «Amor de pobre».',
-        source: 'Diario Trome',
+        source: 'José Rojas',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/octubre/pascualillo-coronado.jpg'
       },
       {
@@ -592,7 +592,7 @@ window.OBITUARIO_DATA = [
         years: '(1930–2026)',
         role: 'Inversionista y filántropo estadounidense',
         bio: 'Conocido como el «Oráculo de Omaha», convirtió Berkshire Hathaway, una empresa textil en declive, en uno de los mayores conglomerados de Estados Unidos. Hizo de la inversión a largo plazo su sello y donó miles de millones de dólares en acciones a obras benéficas. Murió el 1 de diciembre a los 96 años.',
-        source: 'GettyImages',
+        source: 'AFP',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/diciembre/warren-buffet.png'
       },
       {
