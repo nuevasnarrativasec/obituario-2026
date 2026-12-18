@@ -19,7 +19,7 @@ window.OBITUARIO_DATA = [
         years: '(1947–2026)',
         role: 'Historiador y sociólogo peruano',
         bio: 'Profesor principal de la PUCP, investigó el racismo y la violencia política en el Perú. En El tiempo del miedo estudió los orígenes y el desarrollo del conflicto armado interno.',
-        source: 'Archivo histórico El Comercio',
+        source: 'Archivo El Comercio',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/enero/nelson-manrique.jpg'
       },
       {
@@ -161,7 +161,7 @@ window.OBITUARIO_DATA = [
         years: '(1962–2026)',
         role: 'Comediante e imitador peruano',
         bio: 'Se hizo conocido por sus imitaciones en la televisión, en programas como Risas y salsa y Recargados de risa. En la radio fue una de las voces de Los Chistosos, de RPP.',
-        source: 'Alessandro Currarino | El Comercio',
+        source: 'Alessandro Currarino',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/marzo/manolo-rojas.jpg'
       },
       {
@@ -231,7 +231,7 @@ window.OBITUARIO_DATA = [
         years: '(1964–2026)',
         role: 'Economista peruano',
         bio: 'Fue ministro de Economía y Finanzas durante el gobierno de Martín Vizcarra y presidió el Consejo Fiscal entre 2020 y 2024. Al momento de su fallecimiento, era vicepresidente del directorio del Banco Central de Reserva del Perú. Falleció el 27 de mayo, a los 61 años.',
-        source: 'Alessandro Currarino / El Comercio',
+        source: 'Alessandro Currarino',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/carlos-oliva-neyra.png'
       },
       {
@@ -247,7 +247,7 @@ window.OBITUARIO_DATA = [
         years: '(1942–2026)',
         role: 'Periodista y narrador deportivo peruano',
         bio: 'Fue una de las voces emblemáticas de Ovación, donde trabajó junto a Alfonso «Pocho» Rospigliosi. En más de cinco décadas de trayectoria cubrió doce ediciones de los Juegos Olímpicos, desde Múnich 1972 hasta Río 2016. Falleció el 27 de mayo, a los 84 años.',
-        source: 'Giancarlo Shibayama | El Comercio',
+        source: 'Giancarlo Shibayama',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/mayo/miguel-portanova.png'
       }
     ]
@@ -341,7 +341,7 @@ window.OBITUARIO_DATA = [
         years: '(1920–2026)',
         role: 'Poeta peruano',
         bio: 'Obrero y autodidacta, llevó a la poesía la experiencia de los trabajadores y los barrios populares. Formó el Grupo Intelectual Primero de Mayo y publicó libros como Invasión poderosa y Rebuzno propio.',
-        source: 'Cesar Campos',
+        source: 'César Campos',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/julio/leoncio-bueno.jpg'
       },
       {
@@ -616,7 +616,7 @@ window.OBITUARIO_DATA = [
         years: '(1949–2026)',
         role: 'Escritor, docente e investigador peruano',
         bio: 'Fue docente y vicerrector de Investigación de la Universidad Nacional de Educación La Cantuta. Dedicó su obra a difundir la memoria y la cultura afroperuanas. Entre sus libros figuran Las negras noches del dolor y La maestra de Jecumbuy.',
-        source: 'Consuelo Vargas | Archivo El Comercio',
+        source: 'Consuelo Vargas',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/diciembre/cheche-campos.png'
       }
     ]
