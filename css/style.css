@@ -1156,6 +1156,12 @@ button {
     max-width: 500px;
     width: 75%;
   }
+  #diciembre .fila--duo-circulo .duo-card img[src*="cheche-campos"]{
+    border: 6px solid #A8903E;
+  }
+  #diciembre .fila--duo-circulo .duo-card:has(img[src*="cheche-campos"]) .persona__nombre{
+    color: #A8903E;
+  }
 
 .main-footer{
     background-color: #000;

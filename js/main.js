@@ -44,7 +44,8 @@
     julio: ['circulo', 'cuadrado', 'circulo'],
     agosto: ['circulo', 'cuadrado'],
     setiembre: ['circulo', 'cuadrado'],
-    octubre: ['circulo', 'circulo']
+    octubre: ['circulo', 'circulo'],
+    diciembre: ['circulo']
   };
 
   function el(tag, className, html) {

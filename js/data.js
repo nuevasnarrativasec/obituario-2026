@@ -577,7 +577,7 @@ window.OBITUARIO_DATA = [
   {
     id: 'diciembre',
     label: 'Diciembre',
-    pattern: ['feature', 'feature', 'feature', 'feature'],
+    pattern: ['feature', 'feature', 'feature', 'duo'],
     people: [
       {
         name: 'Michael Caine',
@@ -610,6 +610,14 @@ window.OBITUARIO_DATA = [
         bio: 'Interpretó al astronauta Steve Austin, reconstruido con implantes biónicos, en El hombre de los seis millones de dólares. En los años ochenta protagonizó The Fall Guy como Colt Seavers, un doble de riesgo que también trabajaba como cazarrecompensas. Falleció el 12 de diciembre, a los 87 años.',
         source: 'AP',
         img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/diciembre/lee-majors.png'
+      },
+      {
+        name: 'José «Cheche» Campos Dávila',
+        years: '(1949–2026)',
+        role: 'Escritor, docente e investigador peruano',
+        bio: 'Fue docente y vicerrector de Investigación de la Universidad Nacional de Educación La Cantuta. Dedicó su obra a difundir la memoria y la cultura afroperuanas. Entre sus libros figuran Las negras noches del dolor y La maestra de Jecumbuy.',
+        source: 'Facebook',
+        img: 'https://obituario-2026.nuevasnarrativas-ec.workers.dev/img/diciembre/cheche-campos.png'
       }
     ]
   }
